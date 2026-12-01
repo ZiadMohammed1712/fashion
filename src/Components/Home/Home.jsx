@@ -76,7 +76,7 @@ export default function Home() {
   <img
     src="/instapay.png"
     alt="InstaPay"
-    className="w-full max-w-[256px] h-[48px] object-contain"
+    className="w-full max-w-[100%] h-[100%] object-contain"
   />
 </a>
   
