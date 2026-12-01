@@ -57,6 +57,16 @@ export default function Home() {
             <FaInstagram size={20} />  Instagram{" "}
           </a>{" "}
 
+                    <a
+            href="https://www.tiktok.com/@princess.fashion67?_r=1&_t=ZS-9BaqYpuMLeW"
+            target="_blank"
+            className="flex items-center font-semibold hover:font-bold justify-center gap-3 bg-[#000000] py-3 rounded-lg hover:scale-105 transition"
+          >
+            {" "}
+            <FaTiktok size={20} /> Tiktok{" "}
+          </a>{" "}
+
+
 <a
   href="https://ipn.eg/S/mera88princess/instapay/8EfXJV"
   target="_blank"
