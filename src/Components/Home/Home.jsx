@@ -67,7 +67,18 @@ export default function Home() {
           </a>{" "}
 
 
-<a
+
+  
+          <a
+            href="https://princessfashionstore.com/"
+            target="_blank"
+            className="flex items-center font-semibold hover:font-bold justify-center gap-5 bg-[#077b3d] py-3 rounded-lg hover:scale-105 transition"
+          >
+            {" "}
+            <FaShopify  size={22} />  Website {" "}
+          </a>{" "}
+
+          <a
   href="https://ipn.eg/S/mera88princess/instapay/8EfXJV"
   target="_blank"
   rel="noopener noreferrer"
@@ -79,15 +90,6 @@ export default function Home() {
     className="w-full max-w-[100%] h-[100%] object-contain"
   />
 </a>
-  
-          <a
-            href="https://princessfashionstore.com/"
-            target="_blank"
-            className="flex items-center font-semibold hover:font-bold justify-center gap-5 bg-[#077b3d] py-3 rounded-lg hover:scale-105 transition"
-          >
-            {" "}
-            <FaShopify  size={22} />  Website {" "}
-          </a>{" "}
         
         </div>
       </div>
