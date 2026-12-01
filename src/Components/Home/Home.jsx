@@ -65,6 +65,33 @@ export default function Home() {
             {" "}
             <FaTiktok size={20} /> Tiktok{" "}
           </a>{" "}
+          <a
+  href="https://ipn.eg/S/mera88princess/instapay/8EfXJV"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="flex items-center justify-center gap-3 font-semibold
+  bg-gradient-to-r from-[#4B267D] to-[#F28C28]
+  text-white py-3 rounded-lg
+  hover:scale-105 transition duration-300"
+>
+  <svg
+    width="26"
+    height="26"
+    viewBox="0 0 40 40"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M8 12L20 24L32 12M8 28L20 16L32 28"
+      stroke="white"
+      strokeWidth="4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </svg>
+
+  InstaPay
+</a>
   
           <a
             href="https://princessfashionstore.com/"
